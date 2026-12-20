@@ -1,36 +1,37 @@
 # Arash Alfooneh
 
-**Senior Backend Engineer · TypeScript and Python**
+**Senior Backend Engineer**
 
-I design REST and GraphQL services, with a focus on API contracts, authorization, and data modeling. I maintain six open-source backend starters across NestJS and FastAPI.
+I design REST and GraphQL services in TypeScript and Python, with a focus on API contracts, authorization, and data modeling.
 
 Based in Shiraz, Iran · [LinkedIn][linkedin] · [Email][email] · [Telegram][telegram]
 
+## Selected work
+
+### Family Tree
+
+A family relationship platform. The FastAPI backend serves REST and GraphQL and models kinship with PostgreSQL and Neo4j. The Next.js client provides an interactive family-tree view.
+
+[Backend][family-backend] · [Web client][family-front]
+
+### Backend starters
+
+The Clean Architecture starters share application logic across REST and GraphQL. Dedicated starters cover each API style.
+
 ![REST and GraphQL adapters share application use cases backed by PostgreSQL.](assets/backend-architecture.svg)
 
-## Backend starters
-
-| API | NestJS · TypeScript | FastAPI · Python |
+| API | NestJS | FastAPI |
 | :--- | :--- | :--- |
 | **REST + GraphQL** | [Core Clean][nest-clean]<br>Shared use cases, Prisma | [Core Clean][fastapi-clean]<br>Shared use cases, async SQLAlchemy |
 | **REST** | [Core REST][nest-rest]<br>OpenAPI, generated TypeScript client | [Core REST][fastapi-rest]<br>OpenAPI, throttling, bilingual errors |
 | **GraphQL** | [Core GraphQL][nest-graphql]<br>Apollo, query limits, typed Zeus client | [Core GraphQL][fastapi-graphql]<br>Strawberry, schema drift checks in CI |
 
-## Applications and tooling
+### Developer tooling
 
-**Family Tree** models family relationships with PostgreSQL and Neo4j. The FastAPI backend serves REST and GraphQL, and the Next.js client provides an interactive family-tree view. [Backend][family-backend] · [Web client][family-front]
+- [nestjs-ts-morph][ts-morph] scaffolds NestJS modules using the TypeScript abstract syntax tree.
+- [Python project template][python-template] sets up Poetry, pre-commit checks, linting, and CI.
 
-**nestjs-ts-morph** scaffolds NestJS modules using the TypeScript abstract syntax tree. [Repository][ts-morph]
-
-<details>
-<summary>More projects</summary>
-
-- [Python project template][python-template] sets up Poetry, pre-commit checks, linting, and CI for new Python projects.
-- [Falco Messenger][falco] provides real-time messaging over WebSockets with Django Channels.
-
-</details>
-
-[Browse all repositories][repositories]
+[Falco Messenger][falco] · [All repositories][repositories]
 
 ## Experience
 
@@ -42,16 +43,6 @@ Based in Shiraz, Iran · [LinkedIn][linkedin] · [Email][email] · [Telegram][te
 - **Bazroj Tekno** · Django Developer · Sep 2020 – Oct 2021
 
 **BSc, Computer Software Engineering** · Lorestan University · 2019–2024
-
-<details>
-<summary>Contribution calendar animation</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arash3f/arash3f/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Arash3f/arash3f/output/snake.svg" alt="Animated snake traversing my GitHub contribution calendar" />
-</picture>
-
-</details>
 
 [linkedin]: https://www.linkedin.com/in/arash-alfooneh
 [email]: mailto:arash.alfooneh@gmail.com
