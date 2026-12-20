@@ -1,36 +1,34 @@
 # Arash Alfooneh
 
-**Backend Engineer · API Design · Developer Tooling**
+**Senior Backend Engineer · TypeScript and Python**
 
-I build REST and GraphQL services with TypeScript and Python. My open-source work includes backend starters for NestJS and FastAPI, a family-tree application, and tooling for scaffolding NestJS modules.
+I design REST and GraphQL services, with a focus on API contracts, authorization, and data modeling. I maintain six open-source backend starters across NestJS and FastAPI.
 
 Based in Shiraz, Iran · [LinkedIn][linkedin] · [Email][email] · [Telegram][telegram]
 
+![REST and GraphQL adapters share application use cases backed by PostgreSQL.](assets/backend-architecture.svg)
+
 ## Backend starters
 
-Choose by API style and runtime. The Clean Architecture starters show how REST and GraphQL can share application use cases. The REST and GraphQL starters focus on a single API style.
-
-### Shared REST and GraphQL use cases
-
-- [NestJS Core Clean][nest-clean] shares use cases across REST controllers and GraphQL resolvers, with Prisma and PostgreSQL for persistence.
-- [FastAPI Core Clean][fastapi-clean] shares use cases across FastAPI routers and Strawberry resolvers, backed by async SQLAlchemy and PostgreSQL.
-
-### REST
-
-- [NestJS Core REST][nest-rest] includes an OpenAPI contract, a generated TypeScript client, role-based access, and HTTP end-to-end tests.
-- [FastAPI Core REST][fastapi-rest] includes Swagger and ReDoc, request throttling, bilingual errors, and unit, integration, and end-to-end tests.
-
-### GraphQL
-
-- [NestJS Core GraphQL][nest-graphql] combines Apollo Server and Fastify with a code-first schema, query depth and complexity limits, and a typed Zeus client.
-- [FastAPI Core GraphQL][fastapi-graphql] uses Strawberry and checks the committed schema for drift in CI. It also includes resolver guards and a consistent error format.
+| API | NestJS · TypeScript | FastAPI · Python |
+| :--- | :--- | :--- |
+| **REST + GraphQL** | [Core Clean][nest-clean]<br>Shared use cases, Prisma | [Core Clean][fastapi-clean]<br>Shared use cases, async SQLAlchemy |
+| **REST** | [Core REST][nest-rest]<br>OpenAPI, generated TypeScript client | [Core REST][fastapi-rest]<br>OpenAPI, throttling, bilingual errors |
+| **GraphQL** | [Core GraphQL][nest-graphql]<br>Apollo, query limits, typed Zeus client | [Core GraphQL][fastapi-graphql]<br>Strawberry, schema drift checks in CI |
 
 ## Applications and tooling
 
-- [Family tree backend][family-backend] models family relationships with FastAPI, PostgreSQL, and Neo4j. [Family tree frontend][family-front] provides the Next.js web client.
-- [nestjs-ts-morph][ts-morph] scaffolds NestJS modules using the TypeScript abstract syntax tree.
+**Family Tree** models family relationships with PostgreSQL and Neo4j. The FastAPI backend serves REST and GraphQL, and the Next.js client provides an interactive family-tree view. [Backend][family-backend] · [Web client][family-front]
+
+**nestjs-ts-morph** scaffolds NestJS modules using the TypeScript abstract syntax tree. [Repository][ts-morph]
+
+<details>
+<summary>More projects</summary>
+
 - [Python project template][python-template] sets up Poetry, pre-commit checks, linting, and CI for new Python projects.
 - [Falco Messenger][falco] provides real-time messaging over WebSockets with Django Channels.
+
+</details>
 
 [Browse all repositories][repositories]
 
